@@ -5,10 +5,10 @@ created: 2026-12-15T00:13:58.886Z
 modified: 2026-12-15T10:30:00
 ---
 
-This is generally my first stop when looking up anything Improv. It's sometimes slow, and often out of date, but unless people update it ... that's the state of just about every wiki resource on the internet. 
+The Improv Resource Center Wiki (IRC Wiki) is generally my first stop when looking up anything Improv. It's sometimes slow, and often out of date, but unless people update it ... that's the state of just about every wiki resource on the internet. 
 
 >[!question]- What **YOU** can do?
->If you have 10-15 minutes sign up for the IRC wiki and contribute what you can.
+>If you have 10-15 minutes to spare, sign up for the IRC Wiki and contribute what you can.
 
   [Improv Resource Center Wiki](https://wiki.improvresourcecenter.com/)
 
@@ -21,4 +21,3 @@ The Hoopla! Improv Theater in London U.K. has an impressive list of Improv exerc
 Maybe just be inspired by the idea of an idea?
 
   [Hoopla Improv Exercise Encyclopedia](https://www.hooplaimpro.com/improv-encyclopedia.html)
-
