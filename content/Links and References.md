@@ -2,13 +2,16 @@
 publish: true
 title: Links and References
 created: 2026-12-15T00:13:58.886Z
-modified: 2026-12-15T10:30:00
+modified: 2026-12-15T12:07:00
 ---
 
 The Improv Resource Center Wiki (IRC Wiki) is generally my first stop when looking up anything Improv. It's sometimes slow, and often out of date, but unless people update it ... that's the state of just about every wiki resource on the internet. 
 
 >[!question]- What **YOU** can do?
 >If you have 10-15 minutes to spare, sign up for the IRC Wiki and contribute what you can.
+>There's a ton of areas that need updates. Lots of stubs, not a lot of content.
+>
+>... and if the captcha is tripping you up,  it's just Kevin's first name.
 
   [Improv Resource Center Wiki](https://wiki.improvresourcecenter.com/)
 
