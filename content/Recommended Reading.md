@@ -5,13 +5,17 @@ created: 2026-12-15T00:40:47.272Z
 modified: 2026-12-15T10:44:00
 ---
 
-Yes, reading about Improv and how to do Improv feels a little bit like trying to learn how to swim while sitting on your couch at home. When you finally hit the water you find out that it's cold, wet, and you could actually die. The good news is that Improv is not often life or death.
+Yes, reading about Improv and how to do Improv feels a little bit like trying to learn how to swim while sitting on your couch at home. When you finally hit the water you find out that it's cold, wet, and you could actually die. 
+
+The good news is that Improv is not often life or death.
 
 *...Though that could make for an interesting reboot to **Who's Line Is It Anyway?** ...* 
 
+### Pirate Robot Ninja - An Improv Fable
+
 The first reading recommendation I make to Improvisers is **Pirate Robot Ninja by Billy Merritt and Will Hines.**
 
-[Pirate Robot Ninja](https://improvarchive.org/books/pirate-robot-ninja-an-improv-fable)
+  [Pirate Robot Ninja](https://improvarchive.org/books/pirate-robot-ninja-an-improv-fable)
 
 Do yourself a favor and get a copy of this book by whatever means necessary. Physical copies are getting harder to come by. 
 
