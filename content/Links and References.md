@@ -19,7 +19,6 @@ The most interesting section of the IRC Wiki to me is the Improv Forms section
 The Hoopla! Improv Theater in London U.K. has an impressive list of Improv exercises. Some of the descriptions are a little light, but the titles may be a good enough jumping off point to figure out what the exercise should be. 
 
 Maybe just be inspired by the idea of an idea?
-¯\\_(ツ)_/¯
 
   [Hoopla Improv Exercise Encyclopedia](https://www.hooplaimpro.com/improv-encyclopedia.html)
 
