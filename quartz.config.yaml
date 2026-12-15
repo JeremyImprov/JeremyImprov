@@ -52,7 +52,6 @@ plugins:
     options:
       theme: nu-ayu
       mode: both
-      styleSettings: ./style-settings.json
   - source: "@quartz-community/created-modified-date"
     enabled: true
     options:
