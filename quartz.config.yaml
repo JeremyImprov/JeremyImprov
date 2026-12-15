@@ -50,9 +50,9 @@ plugins:
   - source: "@quartz-themes/core"
     enabled: true
     options:
-      theme: nu-ayu # as listed in Obsidian's theme browser
-      mode: both # or dark / light
-      styleSettings: ./style-settings.json # optional: an export from the Style Settings plugin
+      theme: nu-ayu
+      mode: both
+      styleSettings: ./style-settings.json
   - source: "@quartz-community/created-modified-date"
     enabled: true
     options:
