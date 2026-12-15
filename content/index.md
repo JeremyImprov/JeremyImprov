@@ -5,7 +5,6 @@ created: 2026-12-14T23:54:57.306Z
 modified: 2026-12-14T20:47:00
 ---
 
-
 I am a digital hoarder of sorts. I take interest in a topic, I collect information about it, and I try to force it into my brain.
 
 The challenge being there's more information than I have space or time to use effectively.
