@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2026-12-15T00:13:58.886Z
-modified: 2026-12-15T02:17:26.968Z
+modified: 2026-12-14T20:47:00
 ---
 
 This is generally my first stop when looking up anything Improv. It's sometimes slow, and often out of date, but unless people update it ... that's the state of just about every wiki resource on the internet. 

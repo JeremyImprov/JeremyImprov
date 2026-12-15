@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2026-12-15T00:40:47.272Z
-modified: 2026-12-15T01:17:03.465Z
+modified: 2026-12-14T20:48:00
 ---
 
 Yes, reading about Improv and how to do Improv feels a little bit like trying to learn how to swim while sitting on your couch at home. When you finally hit the water you find out that it's cold, wet, and you could actually die. The good news is that Improv is not often life or death. *Though that **could** make for an interesting reboot to **Who's Line Is It Anyway?** ...* 
