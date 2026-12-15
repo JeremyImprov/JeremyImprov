@@ -15,11 +15,11 @@ The Improv Resource Center Wiki (IRC Wiki) is generally my first stop when looki
 >
 >... and if the captcha is tripping you up,  it's just Kevin's first name.
 
-  [Improv Resource Center Wiki](https://wiki.improvresourcecenter.com/)
+&nbsp;&nbsp;&nbsp;&nbsp;[Improv Resource Center Wiki](https://wiki.improvresourcecenter.com/)
 
 The most interesting section of the IRC Wiki to me is the Improv Forms section
 
-  [IRC Wiki - Improv Forms](https://wiki.improvresourcecenter.com/index.php?title=Category:Improv_Forms)
+&nbsp;&nbsp;&nbsp;&nbsp;[IRC Wiki - Improv Forms](https://wiki.improvresourcecenter.com/index.php?title=Category:Improv_Forms)
 
 ### Hoopla! Improv Theater
 
@@ -27,4 +27,4 @@ The Hoopla! Improv Theater in London U.K. has an impressive list of Improv exerc
 
 Maybe just be inspired by the idea of an idea?
 
-  [Hoopla Improv Exercise Encyclopedia](https://www.hooplaimpro.com/improv-encyclopedia.html)
+&nbsp;&nbsp;&nbsp;&nbsp;[Hoopla Improv Exercise Encyclopedia](https://www.hooplaimpro.com/improv-encyclopedia.html)

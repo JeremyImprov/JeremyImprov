@@ -15,7 +15,7 @@ The good news is that Improv is not often life or death.
 
 The first reading recommendation I make to Improvisers is **Pirate Robot Ninja by Billy Merritt and Will Hines.**
 
-  [Pirate Robot Ninja](https://improvarchive.org/books/pirate-robot-ninja-an-improv-fable)
+&nbsp;&nbsp;&nbsp;&nbsp;[Pirate Robot Ninja](https://improvarchive.org/books/pirate-robot-ninja-an-improv-fable)
 
 Do yourself a favor and get a copy of this book by whatever means necessary. Physical copies are getting harder to come by. 
 
