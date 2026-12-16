@@ -3,6 +3,8 @@ publish: true
 title: Recommended Reading
 created: 2026-12-15T00:40:47.272Z
 modified: 2026-12-15T10:44:00
+tags:
+  - recommendations
 ---
 
 Yes, reading about Improv and how to do Improv feels a little bit like trying to learn how to swim while sitting on your couch at home. When you finally hit the water you find out that it's cold, wet, and you could actually die. 
