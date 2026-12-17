@@ -23,4 +23,6 @@ What will be interesting as I start to publish things in a timeline is how that 
 
 The Graph View fully depends on tags. Which is why you'll see that little box on most posts. (This is called the front matter in the world of markdown if you want to put a name on it.) 
 
+You can actually navigate the site through this Graph View. There's not a lot to navigate through at the moment because... well. There's not a lot on this site at the moment. If I curate my content well enough it should eventually be a helpful addition to the site.
+
 For now I'll leave the front matter visible, exposed, and transparent. Maybe that will change over time. We will see how it plays out.
