@@ -425,6 +425,48 @@ describe("analytics scripts", () => {
     assert.equal(pageViews(), 2)
   })
 
+  test("visitor recording posts each page view and its document referrer", async () => {
+    const endpoint = "https://script.google.com/macros/s/test/exec"
+    const { ctx, read } = await emit(
+      { visitorRecordingEndpoint: endpoint, enablePopovers: false, prefetch: false as never },
+      { emitters: [] },
+    )
+    const scripts = importedScripts(read(ctx.hashedResourceNames!["postscript.js"])).map(read)
+    const recorder = scripts.find((script) => script.includes("Visitor recording request failed"))!
+    const requests: { endpoint: string; options: RequestInit }[] = []
+    const document = Object.assign(new EventTarget(), { referrer: "https://referrer.example/" })
+    const location = { pathname: "/first" }
+    const context = createContext({
+      document,
+      location,
+      URLSearchParams,
+      fetch: (url: string, options: RequestInit) => {
+        requests.push({ endpoint: url, options })
+        return Promise.resolve()
+      },
+      console,
+    })
+    context.window = context
+    runInContext(recorder, context)
+
+    document.dispatchEvent(new Event("nav"))
+    location.pathname = "/second"
+    document.dispatchEvent(new Event("nav"))
+
+    assert.equal(requests.length, 2)
+    assert.equal(requests[0].endpoint, endpoint)
+    assert.equal(requests[0].options.method, "POST")
+    assert.equal(requests[0].options.mode, "no-cors")
+    assert.equal(
+      (requests[0].options.body as URLSearchParams).toString(),
+      "page=%2Ffirst&referrer=https%3A%2F%2Freferrer.example%2F",
+    )
+    assert.equal(
+      (requests[1].options.body as URLSearchParams).toString(),
+      "page=%2Fsecond&referrer=https%3A%2F%2Freferrer.example%2F",
+    )
+  })
+
   test("vercel's queue stub is defined in the prescript, before any script runs", async () => {
     const { ctx, read } = await emit({ analytics: { provider: "vercel" } }, { emitters: [] })
     const context = createContext({})

@@ -110,6 +110,25 @@ function addGlobalPageResources(ctx: BuildCtx, componentResources: ComponentReso
   const js = (value: unknown) => JSON.stringify(String(value)).replace(/</g, "\\u003c")
   const analytics = cfg.analytics
 
+  if (cfg.visitorRecordingEndpoint) {
+    componentResources.afterDOMLoaded.push(`
+      const endpoint = ${js(cfg.visitorRecordingEndpoint)};
+      document.addEventListener("nav", () => {
+        const body = new URLSearchParams({
+          page: location.pathname,
+          referrer: document.referrer,
+        });
+        void fetch(endpoint, {
+          method: "POST",
+          mode: "no-cors",
+          body,
+        }).catch((error) => {
+          console.error("Visitor recording request failed", error);
+        });
+      });
+    `)
+  }
+
   if (analytics?.provider === "google") {
     componentResources.afterDOMLoaded.push(`
       const tagId = ${js(analytics.tagId)};
