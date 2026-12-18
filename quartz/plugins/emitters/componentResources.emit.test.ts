@@ -425,7 +425,7 @@ describe("analytics scripts", () => {
     assert.equal(pageViews(), 2)
   })
 
-  test("visitor recording posts each page view and its document referrer", async () => {
+  test("visitor recording posts each page view, user agent, and document referrer", async () => {
     const endpoint = "https://script.google.com/macros/s/test/exec"
     const { ctx, read } = await emit(
       { visitorRecordingEndpoint: endpoint, enablePopovers: false, prefetch: false as never },
@@ -439,6 +439,7 @@ describe("analytics scripts", () => {
     const context = createContext({
       document,
       location,
+      navigator: { userAgent: "Test Browser Agent" },
       URLSearchParams,
       fetch: (url: string, options: RequestInit) => {
         requests.push({ endpoint: url, options })
@@ -459,11 +460,11 @@ describe("analytics scripts", () => {
     assert.equal(requests[0].options.mode, "no-cors")
     assert.equal(
       (requests[0].options.body as URLSearchParams).toString(),
-      "page=%2Ffirst&referrer=https%3A%2F%2Freferrer.example%2F",
+      "userAgent=Test+Browser+Agent&page=%2Ffirst&referrer=https%3A%2F%2Freferrer.example%2F",
     )
     assert.equal(
       (requests[1].options.body as URLSearchParams).toString(),
-      "page=%2Fsecond&referrer=https%3A%2F%2Freferrer.example%2F",
+      "userAgent=Test+Browser+Agent&page=%2Fsecond&referrer=https%3A%2F%2Freferrer.example%2F",
     )
   })
 

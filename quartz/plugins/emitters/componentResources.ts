@@ -115,6 +115,7 @@ function addGlobalPageResources(ctx: BuildCtx, componentResources: ComponentReso
       const endpoint = ${js(cfg.visitorRecordingEndpoint)};
       document.addEventListener("nav", () => {
         const body = new URLSearchParams({
+          userAgent: navigator.userAgent,
           page: location.pathname,
           referrer: document.referrer,
         });
